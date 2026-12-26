@@ -2,6 +2,20 @@
 
 Each entry says what was changed, when, and in which file, as CERN-OHL-S v2 section 3.3(b) requires. The upstream source is given in each entry.
 
+## 2026-12-26: five print files (STL) replaced (Atlas Applied Research Ltd)
+
+The STEP files are unchanged. These STL files had surfaces missing, mostly the sloped faces of screw recesses, because of a fault in how they were exported. If you downloaded one before this date, please use the new one:
+
+- parts/curved-front-debranded.stl
+- parts/pitclamp-lower-v1.1-debranded.stl
+- parts/pitclamp-lower-reinforced-debranded.stl
+- parts/pitclamp-lower-reinforced-sidemount-3030-debranded.stl
+- parts/pitclamp-mini-upper-debranded.stl
+
+**Method:** [tools/step_to_stl.py](tools/step_to_stl.py), which refuses to write a mesh that is not closed or is more than 0.06 mm from the STEP at the centre of any triangle.
+
+**Checks:** each new mesh is closed. At 4,000 test points per part, none was on the wrong side of the surface by more than 0.005 mm. Each slices without errors in Bambu Studio. None has been test printed yet.
+
 ## 2026-12-25: lettering removed from six community parts, one blank part added (Atlas Applied Research Ltd)
 
 Published here on 26 December 2026. No other geometry was changed on purpose.

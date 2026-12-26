@@ -32,7 +32,7 @@ These seven have not been test printed yet.
 - **What changed in each file, and when:** [CHANGES.md](CHANGES.md).
 - **The original notices:** [NOTICE.md](NOTICE.md).
 - **The licence:** [LICENSE](LICENSE), CERN-OHL-S v2.
-- **How the changes were made:** the scripts are [tools/redraw_all.py](tools/redraw_all.py) and [tools/redraw_community_parts.py](tools/redraw_community_parts.py) (CadQuery / Open CASCADE).
+- **How the changes were made:** the scripts are [tools/redraw_all.py](tools/redraw_all.py) and [tools/redraw_community_parts.py](tools/redraw_community_parts.py) (CadQuery / Open CASCADE). Five STLs were re-exported on 26 December 2026 with [tools/step_to_stl.py](tools/step_to_stl.py), because the first ones had surfaces missing.
 
 The active lower clamp keeps its upstream decorative ring inlays as separate solids, so it can still be printed in two colours.
 
