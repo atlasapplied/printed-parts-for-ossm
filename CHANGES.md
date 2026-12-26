@@ -1,8 +1,30 @@
 # Changes
 
-Each entry says what was changed, when, and in which file, as CERN-OHL-S v2 section 3.3(b) requires. The upstream source is https://github.com/researchanddesire/OSSM at commit a4a0400, under `hardware/cad/`.
+Each entry says what was changed, when, and in which file, as CERN-OHL-S v2 section 3.3(b) requires. The upstream source is given in each entry.
+
+## 2026-12-25: lettering removed from six community parts, one blank part added (Atlas Applied Research Ltd)
+
+Published here on 26 December 2026. No other geometry was changed on purpose.
+
+| File here | Upstream file | Change |
+| --- | --- | --- |
+| parts/one-hand-remote-board-interface-debranded.step | armpitMFG/OSSM-Parts @ c5626c7: `Remote Reimagined/Files/STEP/OSSM - Remote Reimagined - Board Interface V1.1.step` | The "OSSM" lettering beside the screen window was removed. |
+| parts/pitclamp-mini-upper-debranded.step | armpitMFG/PitClamp-Mini @ 81e059d: `Files/Bases/STEP/PitClamp Mini - Common - Upper.step` | The "PITCLAMP -mini-" lettering on the outside of the jaw was removed. One mark about 1 mm across is left. |
+| parts/pitclamp-lower-reinforced-debranded.step | KinkyMakers/OSSM-hardware @ e1ec381: `Printed Parts/OSSM Mods/PitClamp Mini Reinforced Standard/STEP/OSSM - Base - PitClamp Mini - Lower V1.1 - Reinforced.stp` | The "OSSM" lettering on the outside of the jaw was removed. The designer's "PITCLAMP -mini-", version and size marks on the mounting face were kept. |
+| parts/pitclamp-lower-reinforced-sidemount-3030-debranded.step | KinkyMakers/OSSM-hardware @ e1ec381: `Printed Parts/OSSM Mods/PitClamp Mini Reinforced 3030 Hinges/STEP/OSSM - Base - PitClamp Mini - Lower V1.1 - Reinforced SideMount 3030.stp` | The same change as the reinforced lower above, with the same marks kept. |
+| parts/remote-clip-debranded.step | researchanddesire/community-mods @ dea7e2d: `mods/ossm/ossm-remote-clip/cad/ossm-remote-clip.step` | The four lettering solids were removed. The clip body is unchanged. |
+| parts/super-ossm-blank-cover-debranded.step | just-b-nsfw/Super-OSSM @ 86c47aa: `1. Super OSSM/PCB Housing/Step/Blank Cover.step` | The "Super OSSM" lettering, which is cut through the end face, was filled. |
+| parts/backpack-faceplate-blank.step | armpitMFG/OSSM-Parts @ c5626c7: `OSSM v2 AIO PCB Backpack Mod/Files/Faceplates/OSSM v2 AIO PCB Backpack - Faceplate Template.step` | None: an exact copy of the designer's blank template. We added the STL. |
+
+Each `.stl` is a mesh of the `.step` beside it.
+
+**Method:** [tools/redraw_community_parts.py](tools/redraw_community_parts.py), using Open CASCADE defeaturing through CadQuery.
+
+**Checks:** each of the six changed files is one valid solid, and pictures of each were compared with the original. None has been test printed yet.
 
 ## 2026-12-22: OSSM and Research and Desire branding removed (Atlas Applied Research Ltd)
+
+The upstream source is https://github.com/researchanddesire/OSSM at commit a4a0400, under `hardware/cad/`.
 
 In every part the only change is that the branding was removed. No other geometry was changed on purpose.
 
